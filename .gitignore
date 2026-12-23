@@ -1,0 +1,13 @@
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+game_history.json
+*.log
+.vscode/
+.idea/
+.DS_Store
